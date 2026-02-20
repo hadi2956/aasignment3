@@ -1,0 +1,8 @@
+[2026-02-20 08:27:58] local.ERROR: Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Cannot use Illuminate\\Support\\Facades\\Route as Route because the name is already in use at C:/xampp/bookstock/routes/web.php:9)
+[stacktrace]
+#0 {main}
+"} 
+[2026-02-20 08:30:12] local.ERROR: Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Cannot use Illuminate\\Support\\Facades\\Route as Route because the name is already in use at C:/xampp/bookstock/routes/web.php:9)
+[stacktrace]
+#0 {main}
+"} 
